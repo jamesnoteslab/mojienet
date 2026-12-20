@@ -71,12 +71,15 @@
 
 魔戒支持多平台客户端，可通过订阅或节点导入进行使用。
 
-常见客户端（示例）：
+常见客户端：
 
-- Clash 系列
-- Shadowrocket (iOS)
-- V2RayN (Windows)
-- V2RayNG (Android)
+- **桌面端（Windows / macOS / Linux）**  
+  - **Windows**：Clash Verge Rev、FlClash、NeoRay、sing-box、Hiddify等，通过订阅链接导入节点；
+  - **macOS** ：Clash Verge Rev、FlClash、ClashX Meta、Shadowrocket 、Quantumult X、Surge、Stash 、Loon、sing-box、Egern、Hiddify等；
+  - **Linux**：Clash Verge Rev、FlClash等，通过订阅链接导入节点；
+- **移动端（iOS / Android）**  
+  - **iOS平台**：Shadowrocket 、Quantumult X、Surge、Stash、Loon、sing-box、Hiddify（需通过合规渠道获取）；  
+  - **Android 平台**：FlClash、Clash Meta、Surfboard、NekoBox、v2rayNG、sing-box、Hiddify，通过订阅链接导入节点；
 
 > 配置步骤请以魔戒官网 / 使用文档为准。
 
